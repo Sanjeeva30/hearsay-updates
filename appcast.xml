@@ -6,6 +6,14 @@
     <description>Hearsay updates</description>
     <language>en</language>
     <item>
+      <title>Hearsay 0.9.40</title>
+      <pubDate>Sun, 20 Dec 2026 07:42:43 +0000</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>0.9.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Sanjeeva30/hearsay-updates/releases/download/v0.9.40/Hearsay-0.9.40.dmg" type="application/octet-stream" sparkle:edSignature="gv8WlerokQe2MBTs6R6A8sFspAVLDPRIb+gQAJIRG4CJ+QJOYLZ/k34lT+Z+pwHToFee41JxpR2X07fMQdVAAw==" length="6268972"/>
+    </item>
+    <item>
       <title>Hearsay 0.9.39</title>
       <pubDate>Wed, 09 Dec 2026 06:22:17 +0000</pubDate>
       <sparkle:version>146</sparkle:version>
